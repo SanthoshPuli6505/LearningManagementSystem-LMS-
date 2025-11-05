@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Course Detail</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Course Hero -->
+    <section class="course-hero">
+        <div class="container course-hero-content">
+            <div class="course-breadcrumb">
+                <a href="index.html">Home</a> <span>›</span> <span id="courseBreadcrumb">Course Title</span>
+            </div>
+            <h1 id="courseTitle">Course Title</h1>
+            <p id="courseDescription">Course description goes here...</p>
+            <div style="display:flex; gap:16px; flex-wrap:wrap;">
+                <span id="courseStudents">0 students</span> • 
+                <span id="courseRating">4.8 (0 reviews)</span> • 
+                <span id="courseDuration">0 hours</span>
+            </div>
+            <button id="enrollBtn" class="btn-primary" style="margin-top:24px;">Enroll Now</button>
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="course-content-section">
+        <div class="container course-layout">
+            <!-- Left Content -->
+            <div>
+                <div class="content-card">
+                    <h2>What You'll Learn</h2>
+                    <ul class="learning-objectives">
+                        <li>Master essential skills for real-world projects</li>
+                        <li>Gain hands-on experience through interactive lessons</li>
+                        <li>Earn a certificate upon completion</li>
+                        <li>Access lifetime course updates</li>
+                    </ul>
+                </div>
+
+                <div class="content-card">
+                    <h2>Course Curriculum</h2>
+                    <div class="curriculum-section">
+                        <div class="section-header">
+                            <h3>Module 1: Introduction</h3>
+                            <span>3 Lessons</span>
+                        </div>
+                        <ul class="lesson-list">
+                            <li class="lesson-item">
+                                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="7"/><path d="M8 4v4l3 2"/></svg>
+                                <span>Welcome to the Course</span><span class="lesson-duration">5 min</span>
+                            </li>
+                            <li class="lesson-item">
+                                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="7"/><path d="M8 4v4l3 2"/></svg>
+                                <span>Setting Up</span><span class="lesson-duration">8 min</span>
+                            </li>
+                            <li class="lesson-item">
+                                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="7"/><path d="M8 4v4l3 2"/></svg>
+                                <span>Understanding Basics</span><span class="lesson-duration">10 min</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Your Instructor</h2>
+                    <div class="instructor-info">
+                        <img src="https://images.unsplash.com/photo-1610484826967-09c5720778c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBsZWFybmluZ3xlbnwwfHx8fDE3NjIyNzMzNjF8MA&ixlib=rb-4.1.0&q=85" alt="Instructor">
+                        <div>
+                            <h3>Sarah Johnson</h3>
+                            <p class="instructor-title">Full Stack Developer</p>
+                            <p class="instructor-bio">Sarah is a senior software engineer with over 10 years of experience in web development and teaching.</p>
+                            <div class="instructor-stats">
+                                <span>12 Courses</span>
+                                <span>5,000+ Students</span>
+                                <span>4.9 Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="course-sidebar">
+                <div class="sidebar-card sticky">
+                    <div class="course-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?crop=entropy&cs=srgb&fm=jpg" alt="Course Thumbnail">
+                    </div>
+                    <div class="price-section">
+                        <span class="current-price">$49.99</span>
+                        <span class="original-price">$199.99</span>
+                        <span class="discount-badge">75% OFF</span>
+                    </div>
+                    <a href="#" class="btn-primary btn-block">Enroll Now</a>
+                    <div class="course-includes">
+                        <h4>This Course Includes:</h4>
+                        <ul>
+                            <li><svg width="16" height="16" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 4h16v12H4z"/></svg> 40 hours of video</li>
+                            <li><svg width="16" height="16" stroke="currentColor" fill="none" stroke-width="2"><circle cx="8" cy="8" r="7"/></svg> Certificate of completion</li>
+                            <li><svg width="16" height="16" stroke="currentColor" fill="none" stroke-width="2"><path d="M12 8v8M8 12h8"/></svg> Downloadable resources</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
